@@ -81,7 +81,7 @@ export class QuoteEstimator {
 
     if (tierEl) tierEl.textContent = data.recommended_tier?.name ?? '';
     if (priceEl) priceEl.textContent = data.estimateLabel ?? formatCurrency(data.estimate_cents);
-    if (daysEl) daysEl.textContent = data.delivery_label ?? '';
+    if (daysEl) daysEl.textContent = data.delivery_label ? `Live in ${data.delivery_label}` : '';
     if (hintEl) {
       hintEl.textContent = data.upscore_hint ?? 'This is the most complete tier. Nothing is left out.';
     }

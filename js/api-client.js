@@ -174,9 +174,9 @@ export class ApiClient {
     if (path.includes('/api/quote') && method === 'POST') {
       // Match the backend estimator rules when API routes are unavailable.
       const tiers = [
-        { id: 'starter', name: 'Starter', price: 600, deliveryDays: [5, 8] },
-        { id: 'growth', name: 'Growth', price: 900, deliveryDays: [8, 14] },
-        { id: 'premium', name: 'Premium', price: 1250, deliveryDays: [14, 20] }
+        { id: 'starter', name: 'Starter', price: 600, deliveryDays: [2, 5] },
+        { id: 'growth', name: 'Growth', price: 900, deliveryDays: [5, 10] },
+        { id: 'premium', name: 'Premium', price: 1250, deliveryDays: [10, 15] }
       ];
 
       const pageCountPoints = [
@@ -224,10 +224,10 @@ export class ApiClient {
       const nextTier = tiers[tiers.indexOf(tier) + 1];
 
       const projectSizes = [
-        { pageCount: 3, days: 5 },
-        { pageCount: 5, days: 8 },
-        { pageCount: 8, days: 12 },
-        { pageCount: 15, days: 20 }
+        { pageCount: 3, days: 2 },
+        { pageCount: 5, days: 5 },
+        { pageCount: 8, days: 9 },
+        { pageCount: 15, days: 15 }
       ];
       const projectSize =
         projectSizes.find((size) => size.pageCount >= pageCount) ??

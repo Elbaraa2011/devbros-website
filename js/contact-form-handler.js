@@ -81,7 +81,7 @@ export class ContactFormHandler {
     }
     if (firstInvalid) {
       firstInvalid.focus();
-      firstInvalid.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      firstInvalid.scrollIntoView({ block: 'center', behavior: 'auto' });
     }
     return !firstInvalid;
   }
@@ -116,13 +116,15 @@ export class ContactFormHandler {
 
     if (!this.validateAll()) return;
 
+    const service = this.fields.service?.value ?? '';
+    const details = this.fields.project_details.value.trim();
     const payload = {
       name: this.fields.name.value,
       email: this.fields.email.value,
       phone: this.fields.phone?.value ?? '',
       business_type: this.fields.business_type.value,
-      interested_tier: this.fields.interested_tier?.value ?? '',
-      project_details: this.fields.project_details.value,
+      interested_tier: '',
+      project_details: service ? `Interested in: ${service}\n\n${details}` : details,
       budget_range: this.fields.budget_range.value
     };
 
@@ -131,24 +133,42 @@ export class ContactFormHandler {
 
     try {
       const data = await this.api.post('/api/contact', payload);
-      this.ui?.toast(data.message ?? 'Thanks. Your inquiry is in.', { type: 'success' });
+      this.ui?.toast(data.message ?? 'Thanks. Your message is in. We will reply today.', { type: 'success' });
       this.form.reset();
-      this.form.querySelector('.field.has-error')?.classList.remove('has-error');
     } catch (error) {
       if (error.fields) {
         for (const [fieldName, message] of Object.entries(error.fields)) {
           const el = this.fields[fieldName];
-          if (el) {
-            this.renderFieldError(el, message);
-          }
+          if (el) this.renderFieldError(el, message);
         }
-        this.ui?.toast('Fix the highlighted fields and submit again.', { type: 'error' });
+        this.ui?.toast('Please fix the highlighted fields and send again.', { type: 'error' });
       } else {
-        this.ui?.toast(error.message ?? 'Submission failed. Try again, or email devbros40@gmail.com.', { type: 'error' });
+        // The site is hosted as static pages, so there may be no form server.
+        // Never lose the inquiry: open the visitor's email app with it filled in.
+        this.openEmailFallback(payload);
       }
     } finally {
       this.isSubmitting = false;
       this.setLoading(false);
     }
+  }
+
+  openEmailFallback(p) {
+    const subject = `New inquiry from ${p.name} (${p.business_type})`;
+    const body = [
+      `Name: ${p.name}`,
+      `Email: ${p.email}`,
+      `Phone: ${p.phone || 'not given'}`,
+      `Business type: ${p.business_type}`,
+      `Budget: ${p.budget_range}`,
+      '',
+      p.project_details
+    ].join('\n');
+    window.location.href =
+      `mailto:devbros40@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    this.ui?.toast(
+      'Your email app is opening with your message ready. Just press Send. Or call us at (213) 529-2457.',
+      { type: 'info', duration: 12000 }
+    );
   }
 }

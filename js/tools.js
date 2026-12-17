@@ -3,27 +3,6 @@
  * tiny utilities.
  */
 
-/** Reveal-on-scroll via IntersectionObserver. Never window scroll listeners. */
-export class RevealObserver {
-  constructor() {
-    this.observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-visible');
-            this.observer.unobserve(entry.target);
-          }
-        }
-      },
-      { threshold: 0.15 }
-    );
-  }
-
-  observeAll(selector = '.reveal') {
-    document.querySelectorAll(selector).forEach((el) => this.observer.observe(el));
-  }
-}
-
 /** Formats currency using Intl (no hardcoded formats). */
 export function formatCurrency(cents) {
   return new Intl.NumberFormat('en-US', {

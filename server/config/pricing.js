@@ -7,7 +7,7 @@ export const TIERS = [
     id: 'starter',
     name: 'Starter',
     price: 600,
-    deliveryDays: [5, 8],
+    deliveryDays: [2, 5],
     includes: [
       'Up to 4 pages, built to match your brand',
       'Mobile-friendly, tested on real devices',
@@ -22,7 +22,7 @@ export const TIERS = [
     id: 'growth',
     name: 'Growth',
     price: 900,
-    deliveryDays: [8, 14],
+    deliveryDays: [5, 10],
     includesEverythingIn: 'Starter',
     includes: [
       'Everything in Starter',
@@ -39,7 +39,7 @@ export const TIERS = [
     id: 'premium',
     name: 'Premium',
     price: 1250,
-    deliveryDays: [14, 20],
+    deliveryDays: [10, 15],
     includesEverythingIn: 'Growth',
     includes: [
       'Everything in Growth',
@@ -106,10 +106,10 @@ export const BUSINESS_TYPES = [
 ];
 
 export const PROJECT_SIZES = [
-  { pageCount: 3, days: 5 },
-  { pageCount: 5, days: 8 },
-  { pageCount: 8, days: 12 },
-  { pageCount: 15, days: 20 }
+  { pageCount: 3, days: 2 },
+  { pageCount: 5, days: 5 },
+  { pageCount: 8, days: 9 },
+  { pageCount: 15, days: 15 }
 ];
 
 export function daysForPageCount(pageCount) {
