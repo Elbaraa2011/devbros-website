@@ -15,10 +15,10 @@ export class NavigationController {
 
   bind() {
     // Active route highlighting: mark the link matching the current path.
-    const current = window.location.pathname.split('/').pop() || 'index.html';
+    const current = window.location.pathname.replace(/(index)?\.html$/, '').replace(/(.)\/$/, '$1') || '/';
     document.querySelectorAll('.site-nav a, .mobile-drawer a').forEach((link) => {
       const href = link.getAttribute('href');
-      if (href === current || (window.location.pathname.endsWith('/') && href === 'index.html')) {
+      if (href === current) {
         link.setAttribute('aria-current', 'page');
       }
     });

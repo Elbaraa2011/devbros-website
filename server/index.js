@@ -88,7 +88,8 @@ app.use('/api', buildProjectsRoutes({ projectsController }));
 // Static front-end: five HTML pages at the project root.
 const staticOptions = {
   etag: true,
-  maxAge: 0
+  maxAge: 0,
+  extensions: ['html'] // /services serves services.html, same as cleanUrls in vercel.json
 };
 app.use(express.static(projectRoot, staticOptions));
 
