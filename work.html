@@ -4,13 +4,13 @@
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141210">
-  <title>Our work · Devbros</title>
+  <meta name="theme-color" content="#131314">
+  <title>Our work | Devbros</title>
   <meta name="description" content="Case studies from local businesses: what was broken, what we built, and the results after launch.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=Libre+Franklin:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -42,12 +42,12 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <h1>Real businesses. <em>Measured results.</em></h1>
-        <p>What we built, and what changed after launch.</p>
+        <h1>What we built and what changed after launch</h1>
+        <p>Pick the kind of business closest to yours.</p>
       </div>
     </section>
 
-    <section class="section" style="padding-top:var(--s4);">
+    <section class="section section--first">
       <div class="container">
         <div class="filter-bar" role="group" aria-label="Filter projects by type of business" data-filter-bar>
           <button class="filter-tab is-active" type="button" data-category="All" aria-pressed="true">All</button>
@@ -59,46 +59,43 @@
           <article class="project-card" data-category="Healthcare">
             <div>
               <div class="project-card__client">Dental practice, 2025</div>
-              <h3>Bright Smile Dental</h3>
-                            <p>Appointment booking rebuilt around how the front desk actually answers calls.</p>
+              <h2>Bright Smile Dental</h2>
+              <p>Appointment booking rebuilt around how the front desk actually answers calls.</p>
             </div>
-            <div class="project-card__metrics"><div><div class="metric__value">+140%</div><div class="metric__label">more appointments booked online</div></div><div><div class="metric__value">11 to 3</div><div class="metric__label">taps to book a visit</div></div><div><div class="metric__value">1.2s</div><div class="metric__label">page load on a phone</div></div></div>
+            <dl class="project-card__metrics"><div><dt class="metric__value">+140%</dt><dd class="metric__label">more appointments booked online</dd></div><div><dt class="metric__value">11 to 3</dt><dd class="metric__label">taps to book a visit</dd></div><div><dt class="metric__value">1.2s</dt><dd class="metric__label">page load on a phone</dd></div></dl>
           </article>
           <article class="project-card" data-category="Retail">
             <div>
               <div class="project-card__client">Artisan chocolatier, 2024</div>
-              <h3>Casa Cacao Chocolates</h3>
-                            <p>A seasonal online shop that sells out limited batches without a flood of phone calls.</p>
+              <h2>Casa Cacao Chocolates</h2>
+              <p>A seasonal online shop that sells out limited batches without a flood of phone calls.</p>
             </div>
-            <div class="project-card__metrics"><div><div class="metric__value">2.5x</div><div class="metric__label">faster batch sell-outs</div></div><div><div class="metric__value">-80%</div><div class="metric__label">phone orders during drops</div></div><div><div class="metric__value">4</div><div class="metric__label">seasonal catalogs the owner edits</div></div></div>
+            <dl class="project-card__metrics"><div><dt class="metric__value">2.5x</dt><dd class="metric__label">faster batch sell-outs</dd></div><div><dt class="metric__value">-80%</dt><dd class="metric__label">phone orders during drops</dd></div><div><dt class="metric__value">4</dt><dd class="metric__label">seasonal catalogs the owner edits</dd></div></dl>
           </article>
           <article class="project-card" data-category="Food &amp; Service">
             <div>
               <div class="project-card__client">Neighborhood bakery, 2025</div>
-              <h3>Marigold Bakery</h3>
-                            <p>Catering orders online, and a daily menu the bakers update from a tablet.</p>
+              <h2>Marigold Bakery</h2>
+              <p>Catering orders online, and a daily menu the bakers update from a tablet.</p>
             </div>
-            <div class="project-card__metrics"><div><div class="metric__value">6+ hrs</div><div class="metric__label">of phone time saved each week</div></div><div><div class="metric__value">3x</div><div class="metric__label">more catering orders handled</div></div><div><div class="metric__value">2 min</div><div class="metric__label">to update the daily menu</div></div></div>
+            <dl class="project-card__metrics"><div><dt class="metric__value">6+ hrs</dt><dd class="metric__label">of phone time saved each week</dd></div><div><dt class="metric__value">3x</dt><dd class="metric__label">more catering orders handled</dd></div><div><dt class="metric__value">2 min</dt><dd class="metric__label">to update the daily menu</dd></div></dl>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="cta">
-          <div>
-            <h2>Your business could be <em>next.</em></h2>
-            <p>Free 15-minute call. Fixed price. Live in days.</p>
-          </div>
-          <div class="cta__actions">
-            <a class="btn btn--dark" href="/contact">Book a free 15-min call <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="cta__phone" href="tel:+12135292457">or call (213) 529-2457</a>
-          </div>
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>Your business could be next</h2>
+          <p>The first call is free and takes 15 minutes. You get a fixed price the same day.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="/contact">Book a free 15-minute call</a>
+          <a class="cta__phone" href="tel:+12135292457">or call (213) 529-2457</a>
         </div>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer on-dark">

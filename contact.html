@@ -4,13 +4,13 @@
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141210">
-  <title>Contact · Devbros</title>
+  <meta name="theme-color" content="#131314">
+  <title>Contact | Devbros</title>
   <meta name="description" content="Book a free 15-minute call with Devbros. Same-day reply. Call (213) 529-2457.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=Libre+Franklin:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -42,78 +42,78 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <h1>Let's talk about <em>your business.</em></h1>
-        <p>A real person replies the same business day.</p>
+        <h1>Let's talk about your business</h1>
+        <p>One of us replies the same business day.</p>
       </div>
     </section>
 
-    <section class="section" style="padding-top:var(--s3);">
+    <section class="section section--first">
       <div class="container contact-grid">
-        <div class="form-card">
-          <form data-contact-form novalidate id="consultation-form">
-            <div class="form-grid">
-              <div class="field">
-                <label for="cf-name">Name</label>
-                <input id="cf-name" name="name" type="text" autocomplete="name" required>
-                <div class="error-message" role="alert"></div>
-              </div>
-              <div class="field">
-                <label for="cf-email">Email</label>
-                <input id="cf-email" name="email" type="email" autocomplete="email" spellcheck="false" required>
-                <div class="error-message" role="alert"></div>
-              </div>
-              <div class="field">
-                <label for="cf-phone">Phone <span class="optional-tag">(optional)</span></label>
-                <input id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
-                <div class="error-message" role="alert"></div>
-              </div>
-              <div class="field">
-                <label for="cf-business-type">Business type</label>
-                <select id="cf-business-type" name="business_type" required>
-                  <option value="" selected disabled>Select one&hellip;</option>
-                  <option>Dental or medical practice</option><option>Food business (bakery, restaurant, cafe)</option><option>Artisan or retail shop</option><option>Trades and home services</option><option>Professional services</option><option>Other</option>
-                </select>
-                <div class="error-message" role="alert"></div>
-              </div>
-              <div class="field">
-                <label for="cf-service">I need help with</label>
-                <select id="cf-service" name="service">
-                  <option value="" selected>Not sure yet</option>
-                  <option>AI receptionist</option><option>AI texting assistant</option><option>Missed-call text-back</option><option>A new website</option><option>Fixing my website</option><option>Website + AI</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="cf-budget">Budget</label>
-                <select id="cf-budget" name="budget_range" required>
-                  <option value="" selected disabled>Select one&hellip;</option>
-                  <option>Under $600</option><option>$600 to $900</option><option>$900 to $1250</option><option>Above $1250</option><option>Not sure yet</option>
-                </select>
-                <div class="error-message" role="alert"></div>
-              </div>
-              <div class="field field--full">
-                <label for="cf-details">What's going on?</label>
-                <textarea id="cf-details" name="project_details" required minlength="20" placeholder="Example: we miss calls at lunch and our site is hard to use on phones."></textarea>
-                <div class="error-message" role="alert"></div>
-              </div>
-              <div class="honeypot-field" aria-hidden="true">
-                <label for="cf-website">Website</label>
-                <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
-              </div>
+        <form data-contact-form novalidate id="consultation-form">
+          <div class="form-grid">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required>
+              <div class="error-message" role="alert"></div>
             </div>
-            <div class="form-foot">
-              <button class="btn btn--primary" type="submit">Send</button>
-              <span>Reply today. No spam.</span>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" spellcheck="false" required>
+              <div class="error-message" role="alert"></div>
             </div>
-          </form>
-        </div>
-        <aside class="contact-aside">
-          <div class="contact-block"><h3>Call or text</h3><a href="tel:+12135292457">(213) 529-2457</a></div>
-          <div class="contact-block"><h3>Email</h3><a href="mailto:devbros40@gmail.com">devbros40@gmail.com</a></div>
-          <div class="contact-block"><h3>Reply time</h3><strong>Same business day</strong><p>Before 6pm Pacific, weekends too.</p></div>
-        </aside>
+            <div class="field">
+              <label for="cf-phone">Phone <span class="optional-tag">(optional)</span></label>
+              <input id="cf-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+              <div class="error-message" role="alert"></div>
+            </div>
+            <div class="field">
+              <label for="cf-business-type">Business type</label>
+              <select id="cf-business-type" name="business_type" required>
+                <option value="" selected disabled>Select one&hellip;</option>
+                <option>Dental or medical practice</option><option>Food business (bakery, restaurant, cafe)</option><option>Artisan or retail shop</option><option>Trades and home services</option><option>Professional services</option><option>Other</option>
+              </select>
+              <div class="error-message" role="alert"></div>
+            </div>
+            <div class="field">
+              <label for="cf-service">I need help with</label>
+              <select id="cf-service" name="service">
+                <option value="" selected>Not sure yet</option>
+                <option>AI receptionist</option><option>AI texting assistant</option><option>Missed-call text-back</option><option>A new website</option><option>Fixing my website</option><option>Website + AI</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="cf-budget">Budget</label>
+              <select id="cf-budget" name="budget_range" required>
+                <option value="" selected disabled>Select one&hellip;</option>
+                <option>Under $600</option><option>$600 to $900</option><option>$900 to $1250</option><option>Above $1250</option><option>Not sure yet</option>
+              </select>
+              <div class="error-message" role="alert"></div>
+            </div>
+            <div class="field field--full">
+              <label for="cf-details">What's going on?</label>
+              <textarea id="cf-details" name="project_details" required minlength="20" placeholder="Example: we miss calls at lunch and our site is hard to use on phones."></textarea>
+              <div class="error-message" role="alert"></div>
+            </div>
+            <div class="honeypot-field" aria-hidden="true">
+              <label for="cf-website">Website</label>
+              <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+          </div>
+          <div class="form-foot">
+            <button class="btn btn--primary" type="submit">Send</button>
+            <span>We reply today and never share your details.</span>
+          </div>
+        </form>
+        <dl class="contact-list">
+          <dt>Call or text</dt>
+          <dd><a href="tel:+12135292457">(213) 529-2457</a></dd>
+          <dt>Email</dt>
+          <dd><a href="mailto:devbros40@gmail.com">devbros40@gmail.com</a></dd>
+          <dt>Reply time</dt>
+          <dd>Same day if you write before 6pm Pacific, weekends too</dd>
+        </dl>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer on-dark">

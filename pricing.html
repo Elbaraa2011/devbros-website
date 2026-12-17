@@ -4,13 +4,13 @@
   <script>try{var t=localStorage.getItem('theme');if(t==='light'||t==='dark')document.documentElement.dataset.theme=t;}catch(e){}</script>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#141210">
-  <title>Pricing · Devbros</title>
+  <meta name="theme-color" content="#131314">
+  <title>Pricing | Devbros</title>
   <meta name="description" content="Websites from $600 one time. AI receptionist, texting assistant and missed-call text-back quoted by volume. Free price estimator.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800;900&family=Libre+Franklin:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -42,39 +42,39 @@
   <main id="main">
     <section class="page-hero">
       <div class="container">
-        <h1>Simple prices. <em>No surprises.</em></h1>
+        <h1>You know the price before we start</h1>
         <p>Websites are a one-time payment. AI services get a fixed quote on your free call.</p>
       </div>
     </section>
 
-    <section class="section" style="padding-top:var(--s3);">
+    <section class="section section--first">
       <div class="container">
-        <div class="tier-grid">
+        <div class="tiers">
           <div class="tier">
-            <div class="tier__name">Starter</div>
-            <div class="tier__price">$600 <small>one time</small></div>
-            <div class="tier__delivery">Live in 2 to 5 days</div>
-            <ul class="ticks"><li>Up to 4 pages</li><li>Mobile-first design</li><li>Contact form + Google Maps</li><li>Basic Google setup</li><li>30 days of fixes</li></ul>
-            <a class="btn  tier__cta" href="/contact">Choose Starter</a>
+            <h2>Starter</h2>
+            <div class="tier__price">$600</div>
+            <div class="tier__delivery">One-time payment, live in 2 to 5 days</div>
+            <ul class="tier__list"><li>Up to 4 pages</li><li>Mobile-first design</li><li>Contact form and Google Maps</li><li>Basic Google setup</li><li>30 days of fixes</li></ul>
+            <a class="btn tier__cta" href="/contact">Choose Starter</a>
           </div>
-          <div class="tier tier--featured">
-            <div class="tier__name">Growth<span class="badge">Most popular</span></div>
-            <div class="tier__price">$900 <small>one time</small></div>
-            <div class="tier__delivery">Live in 5 to 10 days</div>
-            <ul class="ticks"><li class="is-inherited">Everything in Starter</li><li>Up to 8 pages</li><li>Booking or quote form</li><li>Blog + photo gallery</li><li>60 days of fixes</li></ul>
+          <div class="tier">
+            <h2>Growth <span>(most popular)</span></h2>
+            <div class="tier__price">$900</div>
+            <div class="tier__delivery">One-time payment, live in 5 to 10 days</div>
+            <ul class="tier__list"><li><strong>Everything in Starter</strong></li><li>Up to 8 pages</li><li>Booking or quote form</li><li>Blog and photo gallery</li><li>60 days of fixes</li></ul>
             <a class="btn btn--primary tier__cta" href="/contact">Choose Growth</a>
           </div>
           <div class="tier">
-            <div class="tier__name">Premium</div>
-            <div class="tier__price">$1,250 <small>one time</small></div>
-            <div class="tier__delivery">Live in 10 to 15 days</div>
-            <ul class="ticks"><li class="is-inherited">Everything in Growth</li><li>Up to 15 pages</li><li>Online store + payments</li><li>Move from your old site</li><li>Domain included, 90 days of fixes</li></ul>
-            <a class="btn  tier__cta" href="/contact">Choose Premium</a>
+            <h2>Premium</h2>
+            <div class="tier__price">$1,250</div>
+            <div class="tier__delivery">One-time payment, live in 10 to 15 days</div>
+            <ul class="tier__list"><li><strong>Everything in Growth</strong></li><li>Up to 15 pages</li><li>Online store and payments</li><li>Move from your old site</li><li>Domain included, 90 days of fixes</li></ul>
+            <a class="btn tier__cta" href="/contact">Choose Premium</a>
           </div>
         </div>
-        <div class="note" style="margin-top:var(--s3);">
-          <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></span>
-          <p><strong>AI receptionist, texting assistant, missed-call text-back</strong>One-time setup plus a simple monthly plan, based on your call volume. <a class="text-link" href="/contact">Get my quote</a></p>
+        <div class="ai-price">
+          <h2>AI receptionist, texting and missed-call text-back</h2>
+          <p>One-time setup plus a simple monthly plan, based on your call volume. <a class="text-link" href="/contact">Get my quote</a></p>
         </div>
       </div>
     </section>
@@ -82,8 +82,7 @@
     <section class="section section--alt" id="estimator">
       <div class="container">
         <div class="section-head">
-          <span class="kicker">Price estimator</span>
-          <h2>What will <em>my website</em> cost?</h2>
+          <h2>Estimate the price of your website</h2>
         </div>
         <div class="estimator" data-estimator>
           <div>
@@ -108,7 +107,7 @@
                 <label class="choice"><input type="radio" name="cms" data-est-cms value="migration"> Move my old site</label>
               </div>
             </fieldset>
-            <fieldset style="margin-bottom:0;">
+            <fieldset>
               <legend>How soon?</legend>
               <div class="choice-grid">
                 <label class="choice"><input type="radio" name="timeline" data-est-timeline value="standard" checked> Normal pace</label>
@@ -123,27 +122,24 @@
             <p class="estimator__hint" data-est-days>&hellip;</p>
             <ul data-est-breakdown></ul>
             <p class="estimator__hint" data-est-hint></p>
-            <a class="btn btn--primary" href="/contact" style="width:100%;">Request this plan <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--primary btn--block" href="/contact">Request this plan</a>
           </aside>
         </div>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container">
-        <div class="cta">
-          <div>
-            <h2>Same-day reply, <em>guaranteed.</em></h2>
-            <p>Miss it and you get 10% off your quote.</p>
-          </div>
-          <div class="cta__actions">
-            <a class="btn btn--dark" href="/contact">Book a free 15-min call <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-            <a class="cta__phone" href="tel:+12135292457">or call (213) 529-2457</a>
-          </div>
+    <section class="cta">
+      <div class="container cta__inner">
+        <div>
+          <h2>We reply the same day or you get 10% off</h2>
+          <p>Send your question before 6pm Pacific and you will hear from us today.</p>
+        </div>
+        <div class="cta__actions">
+          <a class="btn btn--dark" href="/contact">Book a free 15-minute call</a>
+          <a class="cta__phone" href="tel:+12135292457">or call (213) 529-2457</a>
         </div>
       </div>
     </section>
-
   </main>
 
   <footer class="site-footer on-dark">
