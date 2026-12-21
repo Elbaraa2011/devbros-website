@@ -8,6 +8,7 @@ import { UIController } from './ui-controller.js';
 import { ContactFormHandler } from './contact-form-handler.js';
 import { PortfolioFilter } from './portfolio-filter.js';
 import { QuoteEstimator } from './quote-estimator.js';
+import { ServiceExplainer } from './service-explainer.js';
 
 export class DevbrosApp {
   constructor() {
@@ -33,6 +34,10 @@ export class DevbrosApp {
 
     if (document.querySelector('[data-filter-bar]')) {
       new PortfolioFilter();
+    }
+
+    if (document.querySelector('[data-service]')) {
+      new ServiceExplainer();
     }
 
     if (document.querySelector('[data-estimator]')) {

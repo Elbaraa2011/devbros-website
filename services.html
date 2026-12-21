@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#131314">
   <title>Services | Devbros</title>
-  <meta name="description" content="AI receptionist, AI texting assistant, missed-call text-back, custom websites, online ordering and website rescue for local businesses.">
+  <meta name="description" content="AI receptionist, AI texting assistant, missed-call text-back, custom websites, Google Business setup, online ordering and website rescue for local businesses.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -43,52 +43,28 @@
     <section class="page-hero">
       <div class="container">
         <h1>We answer your phone and build your website</h1>
-        <p>Pick one service or all six. We set everything up and explain it in plain English.</p>
+        <p>Tap any service to see what happens, step by step.</p>
       </div>
     </section>
 
     <section class="section section--first">
       <div class="container">
-        <div class="split" id="ai">
-          <h2>AI front desk</h2>
-          <div>
-          <article class="service">
-            <h3>AI receptionist</h3>
-            <p>Answers your phone 24/7 in a natural voice and books the appointment.</p>
-            <p class="service__facts">Books straight into your calendar and forwards urgent calls to you.</p>
-          </article>
-          <article class="service">
-            <h3>AI texting assistant</h3>
-            <p>Replies to WhatsApp and SMS in seconds, with your own prices and hours.</p>
-            <p class="service__facts">Takes orders, and hands the chat to you when a person is needed.</p>
-          </article>
-          <article class="service">
-            <h3>Missed-call text-back</h3>
-            <p>Anyone you miss gets a text from your number right away.</p>
-            <p class="service__facts">You keep the same number, and all replies land in one inbox.</p>
-          </article>
-          </div>
+        <div class="svc-group" id="ai">
+          <h2 class="svc-group__title">AI front desk</h2>
+          <ul class="svc-list">
+            <li><button class="svc-open" type="button" data-service="receptionist" aria-haspopup="dialog"><span class="svc-open__name">AI receptionist</span><span class="svc-open__desc">Answers every call, day and night, and books the appointment.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+            <li><button class="svc-open" type="button" data-service="texting" aria-haspopup="dialog"><span class="svc-open__name">AI texting assistant</span><span class="svc-open__desc">Replies on WhatsApp and SMS in seconds.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+            <li><button class="svc-open" type="button" data-service="textback" aria-haspopup="dialog"><span class="svc-open__name">Missed-call text-back</span><span class="svc-open__desc">Every missed caller gets a text right away.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+          </ul>
         </div>
-
-        <div class="split" id="web">
-          <h2>Websites</h2>
-          <div>
-          <article class="service">
-            <h3>Custom websites</h3>
-            <p>A fast site built for your business, with a call button on every page.</p>
-            <p class="service__facts">Made for phones first, connected to Google Maps, from $600.</p>
-          </article>
-          <article class="service">
-            <h3>Online ordering</h3>
-            <p>Menus, catalogs, bookings and secure checkout.</p>
-            <p class="service__facts">Works with Stripe and PayPal, and you can edit it yourself.</p>
-          </article>
-          <article class="service">
-            <h3>Website rescue</h3>
-            <p>Move off WordPress, Wix or Shopify and keep your Google ranking.</p>
-            <p class="service__facts">Your old links keep working and the site stays up during the move.</p>
-          </article>
-          </div>
+        <div class="svc-group" id="web">
+          <h2 class="svc-group__title">Websites and Google</h2>
+          <ul class="svc-list">
+            <li><button class="svc-open" type="button" data-service="websites" aria-haspopup="dialog"><span class="svc-open__name">Custom websites</span><span class="svc-open__desc">A fast site for your business, with a call button on every page.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+            <li><button class="svc-open" type="button" data-service="google" aria-haspopup="dialog"><span class="svc-open__name">Google Business setup</span><span class="svc-open__desc">Show up on Google Maps and Search with the right hours, photos and phone number.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+            <li><button class="svc-open" type="button" data-service="ordering" aria-haspopup="dialog"><span class="svc-open__name">Online ordering</span><span class="svc-open__desc">Menus, bookings and payments on your own site.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+            <li><button class="svc-open" type="button" data-service="rescue" aria-haspopup="dialog"><span class="svc-open__name">Website rescue</span><span class="svc-open__desc">Move an old site and keep your Google ranking.</span><span class="svc-open__cta"><span class="svc-open__label">See how it works</span><span class="svc-open__plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></span></button></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -163,6 +139,7 @@
             <li><a href="/services#ai">AI texting assistant</a></li>
             <li><a href="/services#ai">AI receptionist</a></li>
             <li><a href="/services#ai">Missed-call text-back</a></li>
+            <li><a href="/services#google">Google Business setup</a></li>
           </ul>
         </div>
         <div>
